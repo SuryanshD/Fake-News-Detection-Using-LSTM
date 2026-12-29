@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# Dataset: download separately (see README)
+Fake.csv
+True.csv
+.DS_Store

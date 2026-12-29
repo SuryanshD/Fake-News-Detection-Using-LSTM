@@ -1,0 +1,10 @@
+# Versions this notebook was re-checked with in December 2026 (Python 3.12).
+# The original 2024 run used Python 3.10 and TensorFlow 2.x; the exact
+# original package versions weren't recorded.
+tensorflow==2.22.1
+# TensorFlow 2.22.1 fails to import with numpy 2.6 ('_tf_api_names' error).
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.10.0
+matplotlib==3.11.2
+jupyter==1.1.1
